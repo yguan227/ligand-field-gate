@@ -1,0 +1,6 @@
+# versions used to produce the published numbers (Python 3.7.1)
+numpy==1.21.6
+scipy==1.7.3
+scikit-learn==1.0.2
+xgboost==1.6.2
+shap==0.42.1
