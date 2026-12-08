@@ -8,12 +8,12 @@ The scripts build the single-atom candidate library, compute the descriptors and
 
 ## Scripts
 
-| Script | Content | Paper |
-|---|---|---|
-| `build_screening_database.py` | Candidate library, descriptors (D_arr, σ(M), η*) and the criterion funnel | Figure 1f |
-| `shap_interaction.py` | Main-effect and interaction decomposition (Tree SHAP) | Figure 1e, Table S1 |
-| `benchmark_on_clean.py` | Nine estimators under leave-one-metal-out and random ten-fold splits | Figure 2b, Table S4 |
-| `screen_all.py` | Prediction, 90% interval and applicability tier for every candidate | Supplementary Data 1 |
+| Script | Content |
+|---|---|
+| `build_screening_database.py` | Candidate library, descriptors (D_arr, σ(M), η*) and the criterion funnel |
+| `shap_interaction.py` | Main-effect and interaction decomposition (Tree SHAP) |
+| `benchmark_on_clean.py` | Nine estimators under leave-one-metal-out and random ten-fold splits |
+| `screen_all.py` | Prediction, 90% interval and applicability tier for every candidate |
 
 ## Data
 
