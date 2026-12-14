@@ -2,7 +2,7 @@
 
 Code and data for the screening and machine-learning analysis in
 
-> Y. Guan *et al.*, "Machine Learning Uncovers a Ligand-Field Gate for Coordination Design", *J. Am. Chem. Soc.* (2026). DOI to be added.
+> Y. Guan *et al.*, "Machine Learning Uncovers a Ligand-Field Gate for Coordination Design", *J. Am. Chem. Soc.* (2026). https://doi.org/10.1021/jacs.6c18957
 
 The scripts build the single-atom candidate library, compute the descriptors and the metal gate σ(M), decompose the descriptor space with SHAP interaction values, benchmark the regressors and run the screen with calibrated intervals. DFT input and output files are not included. The computed step energies (*NO → *NHO, eV) are provided in `data/full_database.csv`.
 
